@@ -123,3 +123,14 @@ body header a,body header nav a{color:#111!important}body header img{filter:brig
 body header a.rounded-full:hover{background:#111!important;color:#fff!important}
 body[data-home] header:not(.py-3){background:transparent!important;box-shadow:none}
 body[data-home] header:not(.py-3) a{color:#fff!important}body[data-home] header:not(.py-3) img{filter:none}body[data-home] header:not(.py-3) a.rounded-full{border-color:#fff8!important}
+/* mobile fit */
+html,body{overflow-x:clip;max-width:100%}
+main .grid>*{min-width:0}
+@media(max-width:767px){
+main article.group h3{font-size:2.3rem!important}main h2,main h3{overflow-wrap:anywhere}
+body header,body[data-home] header.py-3,body[data-home] header:not(.py-3){top:10px;left:10px;right:10px;padding:.6rem 0!important;border-radius:999px;border:1px solid #0000001a!important}
+body[data-home] header:not(.py-3){background:#0006!important;backdrop-filter:blur(10px);border-color:#fff3!important}
+header>div{padding:0 .9rem!important;gap:.5rem!important}header img{height:24px!important;width:auto}header a.rounded-full{padding:.45rem .8rem!important;font-size:.8rem;white-space:nowrap}
+nav[aria-label=Mobile]{animation:none!important}nav[aria-label=Mobile] a[data-status=active]{transform:none!important;translate:none!important}
+.ag-whatsapp{bottom:96px;right:14px;width:52px;height:52px}
+}
